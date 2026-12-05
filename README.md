@@ -50,7 +50,7 @@ To evaluate the architectural superiority and parameter efficiency of our propos
 | TDN-style [25] | 69.70 | 17.73 ± 0.06 | 17.97 ± 0.10 |
 | TEA-ME-style [24] | 69.70 | 18.17 ± 0.06 | 18.33 ± 0.06 |
 | T-Res + SE-C [55] | 69.70 | 17.83 ± 0.06 | 17.87 ± 0.06 |
-| **ATDE (Ours)** | **69.70** | **17.53 ± 0.05** | **17.63 ± 0.09** |
+| **ATDE (Ours)** | **70.10** | **17.53 ± 0.05** | **17.63 ± 0.09** |
 
 *Note: Our ATDE introduces only a minimal parameter increase (~1.42M) over the baseline and significantly outperforms other temporal-detail mechanisms under the same parameter budget.*
 
