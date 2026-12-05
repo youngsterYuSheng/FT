@@ -41,6 +41,19 @@ To demonstrate the robustness of our model, we report the mean ± std of WER (%)
 
 *Note: The full deployment (Stages 2, 3, and 4) achieves the best and most stable performance. The minimal standard deviation (e.g., ±0.03 on Dev) proves that the improvements are not due to run-to-run variance.*
 
+### Comparison with Temporal-Detail Mechanisms
+To evaluate the architectural superiority and parameter efficiency of our proposed ATDE (referred to as FTDE in earlier versions), we compare it with other temporal-detail mechanisms on PHOENIX-2014. All variants maintain a similar parameter budget (~69.70M) to ensure a fair comparison.
+
+| Method | Params (M) | Dev (%) ↓ | Test (%) ↓ |
+| :--- | :---: | :---: | :---: |
+| Baseline | 68.28 | 18.90 ± 0.10 | 18.91 ± 0.06 |
+| TDN-style [25] | 69.70 | 17.73 ± 0.06 | 17.97 ± 0.10 |
+| TEA-ME-style [24] | 69.70 | 18.17 ± 0.06 | 18.33 ± 0.06 |
+| T-Res + SE-C [55] | 69.70 | 17.83 ± 0.06 | 17.87 ± 0.06 |
+| **ATDE (Ours)** | **69.70** | **17.53 ± 0.05** | **17.63 ± 0.09** |
+
+*Note: Our ATDE introduces only a minimal parameter increase (~1.42M) over the baseline and significantly outperforms other temporal-detail mechanisms under the same parameter budget.*
+
 ## Visualization and Analysis
 
 To provide deeper insights into how TDSign captures fine-grained temporal details, we provide comprehensive qualitative and quantitative visualizations. 
