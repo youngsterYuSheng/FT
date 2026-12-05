@@ -32,7 +32,7 @@ To provide deeper insights into how TDSign captures fine-grained temporal detail
 
 ### 1. Comprehensive Grad-CAM Comparison
 <div align="center">
-  <img src="./assets/fig7.png" width="100%">
+  <img src="./fig7.png" width="100%">
 </div>
 
 A comprehensive Grad-CAM comparison across 10 consecutive frames and 5 state-of-the-art methods. While the Baseline and SEN exhibit scattered attention (e.g., drifting to the background or body), and CorrNet+ occasionally fails to maintain focus, our **FDSign** consistently and precisely focuses on highly informative fine-grained regions (hands and face). This demonstrates that our ATDE effectively guides the visual backbone to capture subtle temporal details.
