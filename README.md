@@ -43,11 +43,11 @@ To provide deeper insights into TDSign, we present qualitative and quantitative 
 **(c) Spectral profiles:** Unit-integral PSD showing the distinct frequency distributions captured by each band, proving that our method extracts structured, brief changes rather than simply smoothing.
 
 ### 3. Error Correction via CTC Decoding
-![CTC Decoding Comparison](.3.png)
+![CTC Decoding Comparison](./3.png)
 A sequence-level comparison of CTC decoding results. Compared to the Baseline and other methods, TDSign (FDSign) effectively corrects substitution and insertion errors (e.g., the word `BESONDERS`), reducing the sentence-level WER from 50.00% to 25.0%.
 
 ### 4. Adaptive Gain Adjustment
-![Adaptive Gain Adjustment](.4.png)
+![Adaptive Gain Adjustment](./4.png)
 **(a) Spatial amplitude adjustment:** The modulated residual highlights specific hand/face regions instead of uniformly scaling the whole image.  
 **(b) Temporal gain:** The effective RMS gain dynamically fluctuates across frames.  
 **(c) Spatial reweighting:** The spatial energy TV (Total Variation) demonstrates that our method performs non-uniform, spatially adaptive reweighting of fine-grained details.
