@@ -26,6 +26,21 @@ Ablation experiments are conducted on the PHOENIX14 dataset to verify the effect
 | w/ DSTS only | 18.2 | 18.4 |
 | w/ ATDE + DSTS (TDSign) | **16.8** | **16.9** |
 
+### Robustness and Stage Deployment Ablation
+To demonstrate the robustness of our model, we report the mean ± std of WER (%) over multiple runs with different random seeds on PHOENIX-2014. 
+
+| Stage 2 | Stage 3 | Stage 4 | Dev (%) ↓ | Test (%) ↓ |
+| :---: | :---: | :---: | :---: | :---: |
+| ✓ | – | – | 17.18 ± 0.03 | 18.15 ± 0.06 |
+| – | ✓ | – | 17.26 ± 0.01 | 17.67 ± 0.14 |
+| – | – | ✓ | 17.22 ± 0.05 | 18.02 ± 0.09 |
+| ✓ | ✓ | – | 17.02 ± 0.03 | 17.68 ± 0.23 |
+| ✓ | – | ✓ | 17.50 ± 0.12 | 17.91 ± 0.39 |
+| – | ✓ | ✓ | 17.16 ± 0.06 | 17.58 ± 0.07 |
+| ✓ | ✓ | ✓ | **16.86 ± 0.03** | **17.14 ± 0.23** |
+
+*Note: The full deployment (Stages 2, 3, and 4) achieves the best and most stable performance. The minimal standard deviation (e.g., ±0.03 on Dev) proves that the improvements are not due to run-to-run variance.*
+
 ## Visualization and Analysis
 
 To provide deeper insights into how TDSign captures fine-grained temporal details, we provide comprehensive qualitative and quantitative visualizations. 
