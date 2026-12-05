@@ -52,6 +52,21 @@ To evaluate the architectural superiority and parameter efficiency of our propos
 | T-Res + SE-C  | 69.70 | 17.83 ± 0.06 | 17.87 ± 0.06 |
 | **ATDE (Ours)** | **69.70** | **17.53 ± 0.05** | **17.63 ± 0.09** |
 
+### Inference Cost and Speed
+
+We evaluate the computational cost and inference speed of our modules on a single NVIDIA L20 GPU with a batch size of 2. All speeds are measured in Clips/s.
+
+| Method | Test WER (%) ↓ | Params (M) | GFLOPs | Speed (Clips/s) ↑ |
+| :--- | :---: | :---: | :---: | :---: |
+| Baseline (R34) | 19.43 ± 0.06 | 68.28 | 472.03 | 15.72 ± 0.09 |
+| + ATDE (Ours) | 17.63 ± 0.09 | 69.70 | 473.20 | 14.89 ± 0.01 |
+| + DSTS (Ours) | 18.63 ± 0.23 | 68.28 | 472.03 | 15.72 ± 0.09 |
+| **TDSign (Full)** | **17.14 ± 0.23** | **69.70** | **473.20** | **14.89 ± 0.01** |
+
+**Notes:**
+- **ATDE** introduces only a minimal overhead of **+1.42M parameters** (+2.1%) and **+1.17 GFLOPs** (+0.25%) over the baseline, while achieving a significant WER improvement. The slight drop in inference speed (from 15.72 to 14.89 Clips/s) is highly acceptable given the accuracy-efficiency trade-off.
+- **DSTS** is a training-only auxiliary module. As shown in the table, it incurs **zero** additional inference cost (identical Params, GFLOPs, and Speed as the Baseline).
+
 *Note: Our ATDE introduces only a minimal parameter increase (~1.42M) over the baseline and significantly outperforms other temporal-detail mechanisms under the same parameter budget.*
 
 ## Visualization and Analysis
