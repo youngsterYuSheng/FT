@@ -58,7 +58,7 @@ We evaluate the computational cost and inference speed of our modules on a singl
 
 | Method | Test WER (%) ↓ | Params (M) | GFLOPs | Speed (Clips/s) ↑ |
 | :--- | :---: | :---: | :---: | :---: |
-| Baseline (R34) | 19.43 ± 0.06 | 68.28 | 472.03 | 15.72 ± 0.09 |
+| Baseline (R34) | 18.93 ± 0.06 | 68.28 | 472.03 | 15.72 ± 0.09 |
 | + ATDE (Ours) | 17.63 ± 0.09 | 69.70 | 473.20 | 14.89 ± 0.01 |
 | + DSTS (Ours) | 18.63 ± 0.23 | 68.28 | 472.03 | 15.72 ± 0.09 |
 | **TDSign (Full)** | **17.14 ± 0.23** | **69.70** | **473.20** | **14.89 ± 0.01** |
