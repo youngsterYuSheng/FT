@@ -28,25 +28,32 @@ Ablation experiments are conducted on the PHOENIX14 dataset to verify the effect
 
 ## Visualization and Analysis
 
-To provide deeper insights into TDSign, we present qualitative and quantitative analyses below.
+To provide deeper insights into how TDSign captures fine-grained temporal details, we provide comprehensive qualitative and quantitative visualizations. 
 
-### 1. Word Discrimination and Band-specific Temporal Allocation
+### 1. Comprehensive Grad-CAM Comparison
+<div align="center">
+  <img src="./assets/fig7.png" width="100%">
+</div>
+
+A comprehensive Grad-CAM comparison across 10 consecutive frames and 5 state-of-the-art methods. While the Baseline and SEN exhibit scattered attention (e.g., drifting to the background or body), and CorrNet+ occasionally fails to maintain focus, our **FDSign** consistently and precisely focuses on highly informative fine-grained regions (hands and face). This demonstrates that our ATDE effectively guides the visual backbone to capture subtle temporal details.
+
+### 2. Word Discrimination and Band-specific Temporal Allocation
 ![Word Discrimination and Grad-CAM](./1.png)
 **Top:** Grad-CAM comparison between CorrNet+ and TDSign across different frames (f128, f135). TDSign produces more focused attention on fine-grained regions (hands/face).  
 **Bottom-Left:** Band-specific temporal allocation showing dynamic energy distribution across different frequency bands.  
 **Bottom-Right:** CTC log-likelihood ratio for word discrimination. The adaptive gain mechanism significantly improves the model's ability to distinguish confused gloss pairs compared to fixed gain and baseline models.
 
-### 2. Spectral Profiles of Residual Operators
+### 3. Spectral Profiles of Residual Operators
 ![Spectral Profiles](./2.png)
 **(a) Residual operators:** The multi-scale temporal residuals \(D_1, D_2, D_3\) act as band-pass filters, capturing different frequency components of temporal motion.  
 **(b) Temporal activity:** Residual RMS over the original frame index.  
 **(c) Spectral profiles:** Unit-integral PSD showing the distinct frequency distributions captured by each band, proving that our method extracts structured, brief changes rather than simply smoothing.
 
-### 3. Error Correction via CTC Decoding
+### 4. Error Correction via CTC Decoding
 ![CTC Decoding Comparison](./3.png)
 A sequence-level comparison of CTC decoding results. Compared to the Baseline and other methods, TDSign (FDSign) effectively corrects substitution and insertion errors (e.g., the word `BESONDERS`), reducing the sentence-level WER from 50.00% to 25.0%.
 
-### 4. Adaptive Gain Adjustment
+### 5. Adaptive Gain Adjustment
 ![Adaptive Gain Adjustment](./4.png)
 **(a) Spatial amplitude adjustment:** The modulated residual highlights specific hand/face regions instead of uniformly scaling the whole image.  
 **(b) Temporal gain:** The effective RMS gain dynamically fluctuates across frames.  
